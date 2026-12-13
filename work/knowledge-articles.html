@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Knowledge Articles · Holly Melone</title>
+  <meta name="description" content="Customer-facing troubleshooting, configuration, and reference articles from Holly Melone's work at Flexera." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=Inter+Tight:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23F4F1E8'/%3E%3Crect x='10' y='10' width='80' height='80' fill='%23E8FF3A'/%3E%3Ctext x='50' y='70' text-anchor='middle' font-family='Georgia,serif' font-size='62' fill='%230E0E0C' font-style='italic'%3Ehm%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="masthead">
+    <div class="wrap row">
+      <a class="brand" href="../index.html" aria-label="Holly Melone home">
+        <strong>Holly Melone</strong>
+        <span class="pipe">/</span>
+        <span class="tag-line">Knowledge &amp; Post-Sales Content</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="./" aria-current="page">Work</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../resume.html">Resume</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <article>
+
+      <header class="wrap cs-head">
+        <a class="cs-back" href="./"><span class="arrow-back" aria-hidden="true">&larr;</span> Work</a>
+        <span class="kicker">Writing samples · Flexera</span>
+        <h1>Knowledge articles.</h1>
+        <p class="deck">Customer-facing troubleshooting, configuration, and reference articles from my work at Flexera, written for IT administrators who need to fix something and get back to work.</p>
+      </header>
+
+      <section class="wrap">
+        <dl class="cs-meta">
+          <div>
+            <dt>Type</dt>
+            <dd>Customer-facing knowledge articles</dd>
+          </div>
+          <div>
+            <dt>Published by</dt>
+            <dd>Flexera</dd>
+          </div>
+          <div>
+            <dt>Audience</dt>
+            <dd class="accent">IT administrators and Flexera customers</dd>
+          </div>
+          <div>
+            <dt>Formats</dt>
+            <dd>Troubleshooting · Configuration · Reference</dd>
+          </div>
+        </dl>
+        <div class="prose" style="margin-top: var(--s-6);">
+          <p>Test account names and a server name in the screenshots are blurred.</p>
+        </div>
+      </section>
+
+      <section class="wrap cs-section">
+        <span class="label">01 / Troubleshooting procedure</span>
+        <h2>Capture web session traffic in a HAR file for troubleshooting</h2>
+        <div class="prose">
+          <p>Support engineers often ask customers for a HAR file, and most customers have never made one. The article explains why support needs it, defines a HAR file in plain terms, and warns up front that the file contains sensitive data such as cookies and passwords.</p>
+          <p>The nine numbered steps follow the order of the clicks in Chrome Developer Tools. Each step that needs one has a cropped, annotated screenshot of the exact control, and the article closes with a link to Google&rsquo;s own help page for readers who want more detail.</p>
+        </div>
+        <figure style="margin: var(--s-6) 0 0; max-width: 760px;">
+          <a href="../assets/samples/har-file-capture.webp" style="display:block; border: 1px solid var(--ink); background: #fff;">
+            <img src="../assets/samples/har-file-capture.webp" width="1058" height="2000" loading="lazy" alt="The article Capture web session traffic in a HAR file for troubleshooting. It opens with why support may ask for a HAR file, an important note about sensitive data, then nine numbered steps for Chrome with screenshots of the Inspect menu and the Network tab." style="width:100%; height:auto;" />
+          </a>
+          <figcaption style="font-family: var(--mono); font-size: var(--t-mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-2); margin-top: var(--s-3);">Select the image to open it at full size</figcaption>
+        </figure>
+      </section>
+      <section class="wrap cs-section">
+        <span class="label">02 / Troubleshooting</span>
+        <h2>Okta &ldquo;400 Login Failed&rdquo; error during single sign-on</h2>
+        <div class="prose">
+          <p>The article names the error exactly as users see it and explains the cause in the first paragraph: the domain Okta is using has not been verified in Flexera One. A screenshot of the error page lets readers confirm they are in the right place.</p>
+          <p>The solution is four short steps with an annotated screenshot that points to the &ldquo;Unverified&rdquo; status. A closing note explains how to avoid the error next time.</p>
+        </div>
+        <figure style="margin: var(--s-6) 0 0; max-width: 760px;">
+          <a href="../assets/samples/okta-400-login-failed.webp" style="display:block; border: 1px solid var(--ink); background: #fff;">
+            <img src="../assets/samples/okta-400-login-failed.webp" width="1148" height="2000" loading="lazy" alt="The article Okta 400 Login Failed error during single sign-on. It shows the Okta error screen, explains that the domain has not been verified in Flexera One, and lists four solution steps with an annotated screenshot of the Identity Providers Domains tab." style="width:100%; height:auto;" />
+          </a>
+          <figcaption style="font-family: var(--mono); font-size: var(--t-mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-2); margin-top: var(--s-3);">Select the image to open it at full size</figcaption>
+        </figure>
+      </section>
+      <section class="wrap cs-section">
+        <span class="label">03 / Configuration procedure</span>
+        <h2>Enable email notifications in Cognos for on-premises configurations</h2>
+        <div class="prose">
+          <p>This procedure depends on work the customer&rsquo;s IT team has to do first, so the article starts with a &ldquo;Before you start&rdquo; checklist. The configuration is split into two procedures, and each one ends with a test step so administrators can confirm it worked before they move on.</p>
+          <p>Lettered sub-steps hold the individual settings, and notes under each setting cover the common exceptions, such as a server with no username or password.</p>
+        </div>
+        <figure style="margin: var(--s-6) 0 0; max-width: 760px;">
+          <a href="../assets/samples/cognos-email-notifications.webp" style="display:block; border: 1px solid var(--ink); background: #fff;">
+            <img src="../assets/samples/cognos-email-notifications.webp" width="704" height="2000" loading="lazy" alt="The article Enable email notifications in Cognos for on-premises configurations. It has a Before you start checklist, numbered configuration steps with lettered sub-steps, and screenshots of the Cognos Configuration Tool notification and database settings." style="width:100%; height:auto;" />
+          </a>
+          <figcaption style="font-family: var(--mono); font-size: var(--t-mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-2); margin-top: var(--s-3);">Select the image to open it at full size</figcaption>
+        </figure>
+      </section>
+      <section class="wrap cs-section">
+        <span class="label">04 / Technical reference</span>
+        <h2>Test connectivity and diagnose CDN issues for Snow Update Service endpoints</h2>
+        <div class="prose">
+          <p>Administrators are asked to run a PowerShell script on a server, so the article explains what the script does before asking them to run it. The checks are grouped by type: DNS resolution, TCP port 443 connectivity, and traceroute.</p>
+          <p>Each group says which command the script uses and what the result tells the reader. The instructions and the script follow.</p>
+        </div>
+        <figure style="margin: var(--s-6) 0 0; max-width: 760px;">
+          <a href="../assets/samples/sus-cdn-diagnostics.webp" style="display:block; border: 1px solid var(--ink); background: #fff;">
+            <img src="../assets/samples/sus-cdn-diagnostics.webp" width="766" height="1913" loading="lazy" alt="The article Test connectivity and diagnose CDN issues for Snow Update Service endpoints. It summarizes what the PowerShell script checks under the headings DNS Resolution, TCP port 443 connectivity test, and Traceroute, then gives instructions and the script." style="width:100%; height:auto;" />
+          </a>
+          <figcaption style="font-family: var(--mono); font-size: var(--t-mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-2); margin-top: var(--s-3);">Select the image to open it at full size</figcaption>
+        </figure>
+      </section>
+
+      <nav class="wrap cs-nav" aria-label="Case study navigation">
+        <a href="./">
+          <span class="label-small">Index</span>
+          ← All work
+        </a>
+        <a class="next" href="ai-tools.html">
+          <span class="label-small">Next</span>
+          AI tools for knowledge content →
+        </a>
+      </nav>
+
+    </article>
+
+  </main>
+
+  <footer class="colophon">
+    <div class="wrap">
+      <div class="row">
+        <div>
+          <h4>Holly Melone</h4>
+          <p>Knowledge strategy and operations leader. Currently Senior Knowledge Manager at Flexera, based in Tampa Bay, Florida.</p>
+        </div>
+        <div>
+          <h4>Index</h4>
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../about.html">About</a></li>
+            <li><a href="../resume.html">Resume</a></li>
+            <li><a href="../contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Elsewhere</h4>
+          <ul>
+            <li><a href="https://www.linkedin.com/in/holly-melone/">LinkedIn</a></li>
+            <li><a href="mailto:hollymelone@yahoo.com">Email</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="copy">
+        <span>© Holly Melone &nbsp;·&nbsp; <span class="year">2026</span></span>
+        <span>All rights reserved</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script>document.querySelectorAll(".year").forEach(function(e){e.textContent=new Date().getFullYear();});</script>
+</body>
+</html>
