@@ -8,6 +8,12 @@
     targets.forEach(el => el.classList.add('in'));
     return;
   }
+  // Show anything already on screen right away so the first view never waits on the fade.
+  const pending = [];
+  targets.forEach(el => {
+    if (el.getBoundingClientRect().top < window.innerHeight) el.classList.add('in');
+    else pending.push(el);
+  });
   const io = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
       if (entry.isIntersecting) {
@@ -15,6 +21,6 @@
         io.unobserve(entry.target);
       }
     });
-  }, { rootMargin: '0px 0px -10% 0px', threshold: 0.05 });
-  targets.forEach(el => io.observe(el));
+  }, { rootMargin: '0px 0px 15% 0px', threshold: 0 });
+  pending.forEach(el => io.observe(el));
 })();
