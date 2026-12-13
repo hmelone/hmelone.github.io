@@ -197,10 +197,6 @@ a:hover {
 .masthead .brand .pipe { color: var(--ink-3); margin-inline: var(--s-2); }
 .masthead .brand .tag-line { color: var(--ink-2); }
 .masthead .brand strong { white-space: nowrap; }
-@media (max-width: 1200px) {
-  .masthead .brand .pipe,
-  .masthead .brand .tag-line { display: none; }
-}
 
 .masthead nav ul {
   list-style: none;
