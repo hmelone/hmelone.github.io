@@ -61,7 +61,7 @@
           </div>
         </dl>
         <div class="prose" style="margin-top: var(--s-6);">
-          <p>Test account names and a server name in the screenshots are blurred.</p>
+          <p>Each article is shown as text, lightly edited for this portfolio. Test account names and a server name in the screenshots are blurred.</p>
         </div>
       </section>
 
@@ -72,12 +72,32 @@
           <p>Support engineers often ask customers for a HAR file, and most customers have never made one. The article explains why support needs it, defines a HAR file in plain terms, and warns up front that the file contains sensitive data such as cookies and passwords.</p>
           <p>The nine numbered steps follow the order of the clicks in Chrome Developer Tools. Each step that needs one has a cropped, annotated screenshot of the exact control, and the article closes with a link to Google&rsquo;s own help page for readers who want more detail.</p>
         </div>
-        <figure style="margin: var(--s-6) 0 0; max-width: 760px;">
-          <a href="../assets/samples/har-file-capture.webp" style="display:block; border: 1px solid var(--ink); background: #fff;">
-            <img src="../assets/samples/har-file-capture.webp" width="1058" height="2000" loading="lazy" alt="The article Capture web session traffic in a HAR file for troubleshooting. It opens with why support may ask for a HAR file, an important note about sensitive data, then nine numbered steps for Chrome with screenshots of the Inspect menu and the Network tab." style="width:100%; height:auto;" />
-          </a>
-          <figcaption style="font-family: var(--mono); font-size: var(--t-mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-2); margin-top: var(--s-3);">Select the image to open it at full size</figcaption>
-        </figure>
+        <div class="kb" role="region" aria-label="Article text: Capture web session traffic in a HAR file">
+          <div class="kb-bar" aria-hidden="true"><i></i><i></i><i></i><span>Flexera knowledge base</span></div>
+          <h3>Capture web session traffic in a HAR file for troubleshooting</h3>
+          <p>Flexera support may need additional information about the network requests generated in your browser to troubleshoot API errors, timeouts, and performance problems.</p>
+          <p>A member of the support team may ask you to record a HAR file, a log of network requests, while the issue occurs. It&rsquo;s also helpful to include any browser console logs.</p>
+          <p>Use the instructions below to generate a HAR file in Chrome.</p>
+          <div class="kb-note"><strong>IMPORTANT:</strong> HAR files contain sensitive data, including the content of your cookies and the pages you downloaded while making the recording. Anyone with access to the HAR file can impersonate your account and access all the information submitted while recording, such as personal details, passwords, and credit card numbers.</div>
+          <h4>Instructions</h4>
+          <h5>Generate a HAR file in Chrome</h5>
+          <ol>
+            <li>Go to the page where you&rsquo;re having the issue.</li>
+            <li>Right-click the page and select <strong>Inspect</strong> to open Chrome Developer Tools.
+              <img src="../assets/samples/kb/har-1.webp" width="786" height="220" loading="lazy" alt="Chrome right-click menu with Inspect highlighted." /></li>
+            <li>In the Developer Tools panel, select the <strong>Network</strong> tab.</li>
+            <li>Find the record button in the top-left corner of the <strong>Network</strong> tab. Make sure it shows it&rsquo;s recording (it&rsquo;s red when recording). Select the record button to turn on recording if it&rsquo;s off.
+              <img src="../assets/samples/kb/har-2.webp" width="828" height="174" loading="lazy" alt="Chrome Network tab with the red record button and the tooltip Stop recording network log." /></li>
+            <li>Select the <strong>Preserve log</strong> checkbox.</li>
+            <li>Select the <strong>Clear network log</strong> button to clear any existing logs from the <strong>Network</strong> tab.
+              <img src="../assets/samples/kb/har-3.webp" width="825" height="169" loading="lazy" alt="Chrome Network tab with the Clear network log button and its tooltip." /></li>
+            <li>Reproduce the issue you&rsquo;re experiencing in Chrome.</li>
+            <li>Select the download button and save the file to your computer.
+              <img src="../assets/samples/kb/har-4.webp" width="750" height="196" loading="lazy" alt="Chrome Network tab toolbar with the download button and the tooltip Export HAR." /></li>
+            <li>Upload the HAR file to your ticket with Flexera Support for further investigation.</li>
+          </ol>
+          <p>For more details, see <a href="https://support.google.com/admin/answer/7093713" target="_blank" rel="noopener">Capture web session traffic</a> in Google&rsquo;s Help Center.</p>
+        </div>
       </section>
       <section class="wrap cs-section">
         <span class="label">02 / Troubleshooting</span>
@@ -86,12 +106,23 @@
           <p>The article names the error exactly as users see it and explains the cause in the first paragraph: the domain Okta is using has not been verified in Flexera One. A screenshot of the error page lets readers confirm they are in the right place.</p>
           <p>The solution is four short steps with an annotated screenshot that points to the &ldquo;Unverified&rdquo; status. A closing note explains how to avoid the error next time.</p>
         </div>
-        <figure style="margin: var(--s-6) 0 0; max-width: 760px;">
-          <a href="../assets/samples/okta-400-login-failed.webp" style="display:block; border: 1px solid var(--ink); background: #fff;">
-            <img src="../assets/samples/okta-400-login-failed.webp" width="1148" height="2000" loading="lazy" alt="The article Okta 400 Login Failed error during single sign-on. It shows the Okta error screen, explains that the domain has not been verified in Flexera One, and lists four solution steps with an annotated screenshot of the Identity Providers Domains tab." style="width:100%; height:auto;" />
-          </a>
-          <figcaption style="font-family: var(--mono); font-size: var(--t-mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-2); margin-top: var(--s-3);">Select the image to open it at full size</figcaption>
-        </figure>
+        <div class="kb" role="region" aria-label="Article text: Okta 400 Login Failed error">
+          <div class="kb-bar" aria-hidden="true"><i></i><i></i><i></i><span>Flexera knowledge base</span></div>
+          <h3>Okta &ldquo;400 Login Failed&rdquo; error during single sign-on (SSO)</h3>
+          <p>You might see a &ldquo;400 Login Failed&rdquo; error when you use Okta single sign-on (SSO) to log in to Flexera One. This error occurs when Okta tries to authenticate with a domain that hasn&rsquo;t been verified in Flexera One. Flexera One requires each domain used for SSO to be verified to protect the security of the sign-in process.</p>
+          <img src="../assets/samples/kb/okta-1.webp" width="547" height="591" loading="lazy" alt="Okta error page showing 400, Login Failed, and the error code GENERAL_NONSUCCESS." />
+          <h4>Solution</h4>
+          <p>To resolve the Okta &ldquo;400 Login Failed&rdquo; error, follow these steps.</p>
+          <ol>
+            <li>Log in to Flexera One.</li>
+            <li>Go to <strong>Administration &gt; Identity Providers &gt; Domains</strong>.
+              <img src="../assets/samples/kb/okta-2.webp" width="1070" height="482" loading="lazy" alt="Flexera One Identity Providers page on the Domains tab. The Add a Domain button is highlighted, and an arrow points to a domain with the status Unverified." /></li>
+            <li>Select <strong>Add a Domain</strong> and follow the prompts.</li>
+            <li>Save the changes to the identity provider settings.</li>
+          </ol>
+          <p>Try signing in with SSO again to confirm the issue is resolved.</p>
+          <div class="kb-note"><strong>NOTE:</strong> To avoid this error in the future, verify any new domain before you use it for SSO.</div>
+        </div>
       </section>
       <section class="wrap cs-section">
         <span class="label">03 / Configuration procedure</span>
@@ -100,12 +131,47 @@
           <p>This procedure depends on work the customer&rsquo;s IT team has to do first, so the article starts with a &ldquo;Before you start&rdquo; checklist. The configuration is split into two procedures, and each one ends with a test step so administrators can confirm it worked before they move on.</p>
           <p>Lettered sub-steps hold the individual settings, and notes under each setting cover the common exceptions, such as a server with no username or password.</p>
         </div>
-        <figure style="margin: var(--s-6) 0 0; max-width: 760px;">
-          <a href="../assets/samples/cognos-email-notifications.webp" style="display:block; border: 1px solid var(--ink); background: #fff;">
-            <img src="../assets/samples/cognos-email-notifications.webp" width="704" height="2000" loading="lazy" alt="The article Enable email notifications in Cognos for on-premises configurations. It has a Before you start checklist, numbered configuration steps with lettered sub-steps, and screenshots of the Cognos Configuration Tool notification and database settings." style="width:100%; height:auto;" />
-          </a>
-          <figcaption style="font-family: var(--mono); font-size: var(--t-mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-2); margin-top: var(--s-3);">Select the image to open it at full size</figcaption>
-        </figure>
+        <div class="kb" role="region" aria-label="Article text: Enable email notifications in Cognos">
+          <div class="kb-bar" aria-hidden="true"><i></i><i></i><i></i><span>Flexera knowledge base</span></div>
+          <h3>Enable email notifications in Cognos for on-premises configurations</h3>
+          <p>You can enable email notifications in Cognos to receive alerts when a new report version becomes available.</p>
+          <h4>Before you start</h4>
+          <p>Before you enable email notifications in Cognos, your IT team needs to do the following:</p>
+          <ul>
+            <li>Create an email distribution group for a generic default sender, such as NotificationAnalytics@yourcompany.com.</li>
+            <li>Make sure the email distribution group has no members.</li>
+            <li>Confirm that the Cognos server IP address is added to the SMTP gateway server to allow email relay.</li>
+            <li>Before following the instructions below, use telnet from the Cognos server to verify that email relay works.</li>
+          </ul>
+          <h4>Configure Cognos email notifications</h4>
+          <ol>
+            <li>Launch the Cognos Configuration Tool on the Cognos server.</li>
+            <li>Select <strong>Notification</strong> in the left pane.
+              <img src="../assets/samples/kb/cognos-1.webp" width="638" height="340" loading="lazy" alt="Cognos Configuration Tool with Notification selected in the Explorer pane and the Notification component properties shown: SMTP mail server, account and password, default sender, and SSL encryption enabled." /></li>
+            <li>Enter values in the following fields:
+              <ol>
+                <li>SMTP mail server IP address and port number</li>
+                <li>SMTP server account name and password
+                  <ul><li>If the server has no username and password, leave these fields blank.</li></ul></li>
+                <li>Default sender email address
+                  <ul><li>Use the distribution group you created as the default sender.</li></ul></li>
+                <li>Leave SSL encryption set to <strong>False</strong>. If your emails must be encrypted, set it to <strong>True</strong>.</li>
+              </ol></li>
+            <li>Right-click <strong>Notification</strong> and select <strong>Test</strong>.
+              <img src="../assets/samples/kb/cognos-2.webp" width="219" height="122" loading="lazy" alt="Right-click menu on Notification with Test highlighted." /></li>
+            <li>If the test succeeds, update the notification database by following the steps in the next section. If the test fails, check the information you entered.</li>
+          </ol>
+          <h4>Update the notification database</h4>
+          <ol>
+            <li>In SQL Server, create a separate database for notifications.
+              <ul><li>Use the same database server and port number as the Content Store database.</li></ul></li>
+            <li>Update the <strong>Database name</strong> to the new notification database.
+              <img src="../assets/samples/kb/cognos-3.webp" width="638" height="393" loading="lazy" alt="Cognos Configuration Tool with Notification Database selected and its resource properties shown, including the database server and database name." /></li>
+            <li>Right-click <strong>Notification Database</strong> and select <strong>Test</strong>.
+              <img src="../assets/samples/kb/cognos-4.webp" width="350" height="167" loading="lazy" alt="Right-click menu on Notification Database with Test highlighted." /></li>
+            <li>If the test succeeds, save the configuration and restart the Cognos services.</li>
+          </ol>
+        </div>
       </section>
       <section class="wrap cs-section">
         <span class="label">04 / Technical reference</span>
@@ -114,12 +180,82 @@
           <p>Administrators are asked to run a PowerShell script on a server, so the article explains what the script does before asking them to run it. The checks are grouped by type: DNS resolution, TCP port 443 connectivity, and traceroute.</p>
           <p>Each group says which command the script uses and what the result tells the reader. The instructions and the script follow.</p>
         </div>
-        <figure style="margin: var(--s-6) 0 0; max-width: 760px;">
-          <a href="../assets/samples/sus-cdn-diagnostics.webp" style="display:block; border: 1px solid var(--ink); background: #fff;">
-            <img src="../assets/samples/sus-cdn-diagnostics.webp" width="766" height="1913" loading="lazy" alt="The article Test connectivity and diagnose CDN issues for Snow Update Service endpoints. It summarizes what the PowerShell script checks under the headings DNS Resolution, TCP port 443 connectivity test, and Traceroute, then gives instructions and the script." style="width:100%; height:auto;" />
-          </a>
-          <figcaption style="font-family: var(--mono); font-size: var(--t-mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-2); margin-top: var(--s-3);">Select the image to open it at full size</figcaption>
-        </figure>
+        <div class="kb" role="region" aria-label="Article text: Test connectivity and diagnose CDN issues for Snow Update Service endpoints">
+          <div class="kb-bar" aria-hidden="true"><i></i><i></i><i></i><span>Flexera knowledge base</span></div>
+          <h3>Test connectivity and diagnose CDN issues for Snow Update Service endpoints (SUS)</h3>
+          <p>This article provides a PowerShell script that tests connectivity to Snow Software Update Service (SUS) endpoints and identifies network issues that may affect updates. Use it to verify DNS resolution, CDN configuration, TCP port 443 availability, and network routing, and to find:</p>
+          <ul>
+            <li>TCP connectivity issues (such as firewall blocks)</li>
+            <li>DNS resolution status (such as CDN aliases)</li>
+            <li>Routing path issues (such as high latency or dropped hops)</li>
+          </ul>
+          <h4>What the script does</h4>
+          <p>The script defines a list of commonly used Snow Software and Azure-hosted update endpoints (such as scs.snowsoftware.com and *.azureedge.net). It checks each endpoint for DNS resolution, TCP connectivity, and network routing to help diagnose update failures.</p>
+          <p>For each endpoint, the script runs these checks.</p>
+          <h5>DNS resolution</h5>
+          <ul>
+            <li>Uses <code>Resolve-DnsName</code> to look up:
+              <ul><li>CNAME records (used by CDNs or back-end services)</li><li>IP addresses (A records)</li></ul></li>
+            <li>Helps identify whether the domain is fronted by a CDN, such as:
+              <ul><li>Azure CDN (*.azureedge.net)</li><li>Azure App Service (*.azurewebsites.net)</li><li>Akamai, Cloudflare, and others</li></ul></li>
+          </ul>
+          <h5>TCP port 443 connectivity test</h5>
+          <ul>
+            <li>Uses <code>Test-NetConnection</code> to check whether the endpoint is reachable on port 443 (HTTPS).</li>
+            <li>Displays a success or failure message.</li>
+            <li>If the endpoint is unreachable:
+              <ul><li>Reports the IP address</li><li>Gives a reason: ping failed or TCP handshake failed</li></ul></li>
+          </ul>
+          <h5>Traceroute (tracert)</h5>
+          <ul>
+            <li>Runs a trace to each domain to display the network route and hops.</li>
+            <li>Helps diagnose where connectivity is delayed or blocked.</li>
+            <li>Uses <code>-d</code> to skip hostname resolution for speed and firewall safety.</li>
+          </ul>
+          <h4>Instructions</h4>
+          <ol>
+            <li>Open PowerShell as an administrator on the affected server.</li>
+            <li>Copy and paste the script below into your session.</li>
+          </ol>
+          <pre tabindex="0" aria-label="PowerShell script excerpt"><code>&lt;#
+.SYNOPSIS
+    Snow SUS Endpoint Connectivity Diagnostic Tool
+#&gt;
+&lt;#
+.DESCRIPTION
+    This script tests connectivity to a predefined list of Snow Software endpoints.
+    It performs DNS resolution, CDN provider detection, TCP 443 tests, ICMP ping tests,
+    and pathping traces. Results are printed to the console and logged to a timestamped
+    transcript file in the current directory.
+#&gt;
+
+# ...
+
+# Stop Timer
+$scriptEndTime = Get-Date
+$duration = $scriptEndTime - $scriptStartTime
+
+# Summary
+Write-Host "-----------------------------------------------------"
+Write-Host "Connectivity, DNS/CDN info, and pathpings completed." -ForegroundColor Cyan
+Write-Host ""
+Write-Host "Summary:" -ForegroundColor Cyan
+Write-Host " - Successful TCP 443 connections: $success" -ForegroundColor Green
+Write-Host " - Failed TCP 443 connections:     $failed" -ForegroundColor Red
+Write-Host " - Pathpings with 100% loss hops:  $tracerouteTimeouts" -ForegroundColor Yellow
+Write-Host " - Pathpings that failed:          $tracerouteFailures" -ForegroundColor Yellow
+Write-Host ""
+Write-Host "Total duration: $($duration.ToString())" -ForegroundColor Cyan
+Write-Host ""
+
+# Stop logging and display log location
+Stop-Transcript
+
+Write-Host "-----------------------------------------------------"
+Write-Host "Log file saved at: $logFile" -ForegroundColor Cyan
+Write-Host "-----------------------------------------------------"</code></pre>
+          <p class="kb-cap">Script excerpt. The full script is in the published article.</p>
+        </div>
       </section>
 
       <nav class="wrap cs-nav" aria-label="Case study navigation">
