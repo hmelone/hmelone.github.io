@@ -1846,3 +1846,29 @@ html:not(.js) .reveal { opacity: 1; transform: none; }
 
 /* Keep focused items clear of the sticky header (WCAG 2.4.11) */
 html { scroll-padding-top: 5.5rem; }
+
+/* Covers with real artwork on a light ground, full-bleed stills, and studio badges */
+.card-cover.cover-light,
+.screening .card-cover.cover-light {
+  background: #F7F7F5;
+  box-shadow: inset 0 0 0 1px var(--rule, #E3E3DF);
+}
+.cover-art img { width: 82%; height: auto; max-height: 84%; object-fit: contain; }
+.cover-logo img { width: 58%; }
+.cover-fill img { width: 100%; height: 100%; object-fit: cover; }
+.cover-badge {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0.45rem;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.28);
+}
+.card-cover .cover-badge img,
+.card:hover .card-cover .cover-badge img { width: 100%; height: 100%; object-fit: contain; transform: none; box-shadow: none; }
