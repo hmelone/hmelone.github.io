@@ -3,10 +3,11 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js');</script>
   <title>Designing a Customer Help Center · Holly Melone</title>
   <meta name="description" content="Architecting a dedicated help center as the trusted front door of a post-sales content ecosystem, separating authoritative help from community engagement at scale." />
   <link rel="stylesheet" href="../css/style.css" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23F4F1E8'/%3E%3Crect x='10' y='10' width='80' height='80' fill='%23E8FF3A'/%3E%3Ctext x='50' y='70' text-anchor='middle' font-family='Georgia,serif' font-size='62' fill='%230E0E0C' font-style='italic'%3Ehm%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23F7F7F5'/%3E%3Crect x='10' y='10' width='80' height='80' fill='%232D3FE0'/%3E%3Ctext x='50' y='70' text-anchor='middle' font-family='Georgia,serif' font-size='62' fill='%23FFFFFF' font-style='italic'%3Ehm%3C/text%3E%3C/svg%3E" />
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -183,7 +184,7 @@
             <desc id="ecosystem-desc">A diagram showing the help center at the center of four connected destinations: documentation, training, community, and support.</desc>
 
             <!-- Connectors first so they sit behind the nodes -->
-            <g stroke="#0E0E0C" stroke-width="1.25" fill="none" stroke-dasharray="4 4" opacity="0.65">
+            <g stroke="#0B0B0D" stroke-width="1.25" fill="none" stroke-dasharray="4 4" opacity="0.65">
               <line x1="400" y1="230" x2="170" y2="100" />
               <line x1="400" y1="230" x2="630" y2="100" />
               <line x1="400" y1="230" x2="170" y2="360" />
@@ -192,45 +193,45 @@
 
             <!-- Center: Help Center -->
             <g>
-              <rect x="290" y="170" width="220" height="120" fill="#E8FF3A" stroke="#0E0E0C" stroke-width="2" />
-              <text x="400" y="208" text-anchor="middle" font-family="Instrument Serif, Georgia, serif" font-size="22" font-style="italic" fill="#0E0E0C" font-weight="400">Help Center</text>
-              <text x="400" y="234" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="0.1em" fill="#0E0E0C">FRONT DOOR</text>
-              <text x="400" y="262" text-anchor="middle" font-family="Inter Tight, sans-serif" font-size="11" fill="#0E0E0C" font-style="italic">Knowledge articles · System of record</text>
+              <rect x="290" y="170" width="220" height="120" fill="#DDE3FF" stroke="#0B0B0D" stroke-width="2" />
+              <text x="400" y="208" text-anchor="middle" font-family="Instrument Serif, Georgia, serif" font-size="22" font-style="italic" fill="#0B0B0D" font-weight="400">Help Center</text>
+              <text x="400" y="234" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="0.1em" fill="#0B0B0D">FRONT DOOR</text>
+              <text x="400" y="262" text-anchor="middle" font-family="Inter Tight, sans-serif" font-size="11" fill="#0B0B0D" font-style="italic">Knowledge articles · System of record</text>
             </g>
 
             <!-- Top-left: Docs -->
             <g>
-              <rect x="60" y="60" width="220" height="80" fill="#F4F1E8" stroke="#0E0E0C" stroke-width="1.25" />
-              <text x="170" y="92" text-anchor="middle" font-family="Instrument Serif, Georgia, serif" font-size="18" font-style="italic" fill="#0E0E0C" font-weight="400">Docs</text>
-              <text x="170" y="116" text-anchor="middle" font-family="Inter Tight, sans-serif" font-size="11" fill="#4A4843">Deep technical reference</text>
+              <rect x="60" y="60" width="220" height="80" fill="#F7F7F5" stroke="#0B0B0D" stroke-width="1.25" />
+              <text x="170" y="92" text-anchor="middle" font-family="Instrument Serif, Georgia, serif" font-size="18" font-style="italic" fill="#0B0B0D" font-weight="400">Docs</text>
+              <text x="170" y="116" text-anchor="middle" font-family="Inter Tight, sans-serif" font-size="11" fill="#46464C">Deep technical reference</text>
             </g>
 
             <!-- Top-right: Training -->
             <g>
-              <rect x="520" y="60" width="220" height="80" fill="#F4F1E8" stroke="#0E0E0C" stroke-width="1.25" />
-              <text x="630" y="92" text-anchor="middle" font-family="Instrument Serif, Georgia, serif" font-size="18" font-style="italic" fill="#0E0E0C" font-weight="400">Training</text>
-              <text x="630" y="116" text-anchor="middle" font-family="Inter Tight, sans-serif" font-size="11" fill="#4A4843">Courses · Certifications</text>
+              <rect x="520" y="60" width="220" height="80" fill="#F7F7F5" stroke="#0B0B0D" stroke-width="1.25" />
+              <text x="630" y="92" text-anchor="middle" font-family="Instrument Serif, Georgia, serif" font-size="18" font-style="italic" fill="#0B0B0D" font-weight="400">Training</text>
+              <text x="630" y="116" text-anchor="middle" font-family="Inter Tight, sans-serif" font-size="11" fill="#46464C">Courses · Certifications</text>
             </g>
 
             <!-- Bottom-left: Community -->
             <g>
-              <rect x="60" y="320" width="220" height="80" fill="#F4F1E8" stroke="#0E0E0C" stroke-width="1.25" />
-              <text x="170" y="352" text-anchor="middle" font-family="Instrument Serif, Georgia, serif" font-size="18" font-style="italic" fill="#0E0E0C" font-weight="400">Community</text>
-              <text x="170" y="376" text-anchor="middle" font-family="Inter Tight, sans-serif" font-size="11" fill="#4A4843">Peer discussion · Events</text>
+              <rect x="60" y="320" width="220" height="80" fill="#F7F7F5" stroke="#0B0B0D" stroke-width="1.25" />
+              <text x="170" y="352" text-anchor="middle" font-family="Instrument Serif, Georgia, serif" font-size="18" font-style="italic" fill="#0B0B0D" font-weight="400">Community</text>
+              <text x="170" y="376" text-anchor="middle" font-family="Inter Tight, sans-serif" font-size="11" fill="#46464C">Peer discussion · Events</text>
             </g>
 
             <!-- Bottom-right: Support -->
             <g>
-              <rect x="520" y="320" width="220" height="80" fill="#F4F1E8" stroke="#0E0E0C" stroke-width="1.25" />
-              <text x="630" y="352" text-anchor="middle" font-family="Instrument Serif, Georgia, serif" font-size="18" font-style="italic" fill="#0E0E0C" font-weight="400">Support</text>
-              <text x="630" y="376" text-anchor="middle" font-family="Inter Tight, sans-serif" font-size="11" fill="#4A4843">Cases · Human help</text>
+              <rect x="520" y="320" width="220" height="80" fill="#F7F7F5" stroke="#0B0B0D" stroke-width="1.25" />
+              <text x="630" y="352" text-anchor="middle" font-family="Instrument Serif, Georgia, serif" font-size="18" font-style="italic" fill="#0B0B0D" font-weight="400">Support</text>
+              <text x="630" y="376" text-anchor="middle" font-family="Inter Tight, sans-serif" font-size="11" fill="#46464C">Cases · Human help</text>
             </g>
 
             <!-- Caption-style edge labels -->
-            <text x="290" y="138" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9" letter-spacing="0.08em" fill="#6F6E68">DEPTH ↗</text>
-            <text x="510" y="138" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9" letter-spacing="0.08em" fill="#6F6E68">↖ LEARNING</text>
-            <text x="290" y="328" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9" letter-spacing="0.08em" fill="#6F6E68">PEERS ↘</text>
-            <text x="510" y="328" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9" letter-spacing="0.08em" fill="#6F6E68">↙ ESCALATION</text>
+            <text x="290" y="138" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9" letter-spacing="0.08em" fill="#66666D">DEPTH ↗</text>
+            <text x="510" y="138" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9" letter-spacing="0.08em" fill="#66666D">↖ LEARNING</text>
+            <text x="290" y="328" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9" letter-spacing="0.08em" fill="#66666D">PEERS ↘</text>
+            <text x="510" y="328" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9" letter-spacing="0.08em" fill="#66666D">↙ ESCALATION</text>
           </svg>
           <figcaption style="font-family: var(--mono); font-size: var(--t-mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-2); margin-top: var(--s-3);">Fig. 01. The post-sales content ecosystem. The help center is the front door; the others are linked contextually, never blended.</figcaption>
         </figure>

@@ -3,10 +3,11 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>document.documentElement.classList.add('js');</script>
   <title>Holly Melone · Knowledge Management &amp; Engineering</title>
   <meta name="description" content="Holly Melone designs and operates knowledge systems that make complex information usable, trustworthy, and easy to apply." />
   <link rel="stylesheet" href="css/style.css" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23F4F1E8'/%3E%3Crect x='10' y='10' width='80' height='80' fill='%23E8FF3A'/%3E%3Ctext x='50' y='70' text-anchor='middle' font-family='Georgia,serif' font-size='62' fill='%230E0E0C' font-style='italic'%3Ehm%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23F7F7F5'/%3E%3Crect x='10' y='10' width='80' height='80' fill='%232D3FE0'/%3E%3Ctext x='50' y='70' text-anchor='middle' font-family='Georgia,serif' font-size='62' fill='%23FFFFFF' font-style='italic'%3Ehm%3C/text%3E%3C/svg%3E" />
 </head>
 <body>
 
@@ -33,22 +34,15 @@
 
   <main id="main">
 
-    <!-- ==================== COVER ==================== -->
-    <section class="cover wrap">
-      <div class="top-meta">
-        <span>Portfolio &middot; Tampa Bay, FL</span>
-      </div>
-
-      <h1 class="cover-name">
-        Holly
-        <span class="ital">Melone</span>
-      </h1>
-
-      <div class="lede">
-        <p class="reveal">
+    <!-- ==================== INTRO ==================== -->
+    <section class="intro wrap">
+      <p class="intro-kicker">Portfolio &middot; Tampa Bay, FL</p>
+      <h1 class="intro-name">Holly <em>Melone</em></h1>
+      <div class="intro-row">
+        <p class="intro-lede">
           I design and operate <span class="mark">knowledge systems</span> that make complex information usable, trustworthy, and easy to apply.
         </p>
-        <dl class="meta-grid reveal">
+        <dl class="intro-facts">
           <div>
             <dt>Currently</dt>
             <dd>Senior Knowledge Manager, Flexera</dd>
@@ -66,87 +60,52 @@
     </section>
 
     <!-- ==================== FEATURED WORK ==================== -->
-    <section class="wrap">
-      <div class="section-head">
-        <h2>Featured work.</h2>
-        <span class="meta">Three of six · <a href="work/">View all →</a></span>
-      </div>
+    <section class="screening" aria-labelledby="featured-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="featured-heading">Featured work.</h2>
+          <span class="meta">Three of six · <a href="work/">View all six case studies <span aria-hidden="true">→</span></a></span>
+        </div>
 
-      <div class="feed">
-
-        <a class="entry has-thumb reveal" href="work/flexera.html">
-          <span class="thumb" aria-hidden="true">
-            <svg viewBox="0 0 88 64" xmlns="http://www.w3.org/2000/svg">
-              <rect x="6" y="44" width="76" height="12" fill="#0E0E0C"/>
-              <rect x="16" y="30" width="56" height="11" fill="none" stroke="#0E0E0C" stroke-width="1.5"/>
-              <rect x="26" y="16" width="36" height="11" fill="none" stroke="#0E0E0C" stroke-width="1.5"/>
-              <rect x="34" y="4" width="20" height="10" fill="#E8FF3A" stroke="#0E0E0C" stroke-width="1.5"/>
-            </svg>
-          </span>
-          <div class="body">
-            <h3>The Flexera knowledge transformation</h3>
-            <p>Building a global enterprise knowledge ecosystem from the ground up: governance, KCS, taxonomy, and a 200-author contributor program. Embedding knowledge as operational infrastructure.</p>
-            <ul class="tags">
+        <div class="card-grid card-grid--featured">
+        <article class="card card--case card--lead">
+          <div class="card-cover cover-still"><img src="assets/covers/flexera.webp" width="1400" height="772" alt="" loading="lazy" /></div>
+          <p class="card-kind">Case study</p>
+          <h3 class="card-title"><a href="work/flexera.html">The Flexera knowledge transformation</a></h3>
+          <p class="card-desc">Building a global enterprise knowledge ecosystem from the ground up: governance, KCS, taxonomy, and a 200-author contributor program. Embedding knowledge as operational infrastructure.</p>
+          <ul class="card-tags">
               <li>Knowledge Strategy</li>
               <li>Governance</li>
               <li>KCS</li>
               <li>Contributor Program</li>
-            </ul>
-          </div>
-          <span class="arrow" aria-hidden="true">→</span>
-        </a>
+          </ul>
+        </article>
 
-        <a class="entry has-thumb reveal" href="work/help-center.html">
-          <span class="thumb" aria-hidden="true">
-            <svg viewBox="0 0 88 64" xmlns="http://www.w3.org/2000/svg">
-              <line x1="44" y1="32" x2="16" y2="12" stroke="#0E0E0C" stroke-width="1.5"/>
-              <line x1="44" y1="32" x2="72" y2="12" stroke="#0E0E0C" stroke-width="1.5"/>
-              <line x1="44" y1="32" x2="16" y2="52" stroke="#0E0E0C" stroke-width="1.5"/>
-              <line x1="44" y1="32" x2="72" y2="52" stroke="#0E0E0C" stroke-width="1.5"/>
-              <circle cx="16" cy="12" r="6" fill="none" stroke="#0E0E0C" stroke-width="1.5"/>
-              <circle cx="72" cy="12" r="6" fill="none" stroke="#0E0E0C" stroke-width="1.5"/>
-              <circle cx="16" cy="52" r="6" fill="none" stroke="#0E0E0C" stroke-width="1.5"/>
-              <circle cx="72" cy="52" r="6" fill="none" stroke="#0E0E0C" stroke-width="1.5"/>
-              <circle cx="44" cy="32" r="9" fill="#E8FF3A" stroke="#0E0E0C" stroke-width="1.5"/>
-            </svg>
-          </span>
-          <div class="body">
-            <h3>Designing a customer help center</h3>
-            <p>Architecting a dedicated help center as the trusted front door of a post-sales content ecosystem, separating authoritative help from community engagement so both can do their actual jobs.</p>
-            <ul class="tags">
+        <article class="card card--case">
+          <div class="card-cover cover-still"><img src="assets/covers/help-center.webp" width="1400" height="807" alt="" loading="lazy" /></div>
+          <p class="card-kind">Case study</p>
+          <h3 class="card-title"><a href="work/help-center.html">Designing a customer help center</a></h3>
+          <p class="card-desc">Architecting a dedicated help center as the trusted front door of a post-sales content ecosystem, separating authoritative help from community engagement so both can do their actual jobs.</p>
+          <ul class="card-tags">
               <li>2026 · In progress</li>
               <li>IA &amp; Strategy</li>
               <li>UX</li>
               <li>Post-Sales Content</li>
-            </ul>
-          </div>
-          <span class="arrow" aria-hidden="true">→</span>
-        </a>
+          </ul>
+        </article>
 
-        <a class="entry has-thumb reveal" href="work/ai-for-knowledge.html">
-          <span class="thumb" aria-hidden="true">
-            <svg viewBox="0 0 88 64" xmlns="http://www.w3.org/2000/svg">
-              <rect x="4" y="26" width="16" height="12" fill="none" stroke="#0E0E0C" stroke-width="1.5"/>
-              <rect x="28" y="26" width="16" height="12" fill="#E8FF3A" stroke="#0E0E0C" stroke-width="1.5"/>
-              <rect x="52" y="26" width="16" height="12" fill="#0E0E0C"/>
-              <rect x="74" y="26" width="10" height="12" fill="none" stroke="#0E0E0C" stroke-width="1.5"/>
-              <line x1="20" y1="32" x2="27" y2="32" stroke="#0E0E0C" stroke-width="1.5"/>
-              <line x1="44" y1="32" x2="51" y2="32" stroke="#0E0E0C" stroke-width="1.5"/>
-              <line x1="68" y1="32" x2="73" y2="32" stroke="#0E0E0C" stroke-width="1.5"/>
-            </svg>
-          </span>
-          <div class="body">
-            <h3>AI for knowledge content</h3>
-            <p>Four AI projects in Flexera&rsquo;s knowledge program, including an article-writing agent that cut publishing time from 80 minutes to 10 per article, the Agentforce chatbot, Databricks analytics, and a knowledge intelligence tool in development.</p>
-            <ul class="tags">
+        <article class="card card--case">
+          <div class="card-cover cover-type" aria-hidden="true"><p class="cover-stat">80&rarr;10</p><p class="cover-cap">Minutes per article, before and after the article-writing agent</p></div>
+          <p class="card-kind">Case study</p>
+          <h3 class="card-title"><a href="work/ai-for-knowledge.html">AI for knowledge content</a></h3>
+          <p class="card-desc">Four AI projects in Flexera&rsquo;s knowledge program, including an article-writing agent that cut publishing time from 80 minutes to 10 per article, the Agentforce chatbot, Databricks analytics, and a knowledge intelligence tool in development.</p>
+          <ul class="card-tags">
               <li>AI &amp; Content</li>
               <li>Analytics</li>
               <li>Retrieval</li>
-            </ul>
-          </div>
-          <span class="arrow" aria-hidden="true">→</span>
-        </a>
-
+          </ul>
+        </article>
+        </div>
       </div>
     </section>
 
