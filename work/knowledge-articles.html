@@ -70,23 +70,30 @@
         <h2>Capture web session traffic in a HAR file for troubleshooting</h2>
         <div class="prose">
           <p>Support engineers often ask customers for a HAR file, and most customers have never made one. The article explains why support needs it, defines a HAR file in plain terms, and warns up front that the file contains sensitive data such as cookies and passwords.</p>
-          <p>The nine numbered steps follow the order of the clicks in Chrome Developer Tools. Each step that needs one has a cropped, annotated screenshot of the exact control, and the article closes with a link to Google&rsquo;s own help page for readers who want more detail.</p>
+          <p>The instructions are organized by browser. Chrome, Edge, and Firefox each cover two tasks, recording a HAR file and saving console logs, because support usually needs both. The steps follow the order of the clicks, and each step that needs one has a cropped, annotated screenshot of the exact control.</p>
         </div>
         <div class="kb" role="region" aria-label="Article text: Capture web session traffic in a HAR file">
           <div class="kb-bar" aria-hidden="true"><i></i><i></i><i></i><span>Flexera knowledge base</span></div>
           <h3>Capture web session traffic in a HAR file for troubleshooting</h3>
           <p>Flexera support may need additional information about the network requests generated in your browser to troubleshoot API errors, timeouts, and performance problems.</p>
           <p>A member of the support team may ask you to record a HAR file, a log of network requests, while the issue occurs. It&rsquo;s also helpful to include any browser console logs.</p>
-          <p>Use the instructions below to generate a HAR file in Chrome.</p>
+          <p>Use the instructions below to generate a HAR file and console logs for your browser.</p>
           <div class="kb-note"><strong>IMPORTANT:</strong> HAR files contain sensitive data, including the content of your cookies and the pages you downloaded while making the recording. Anyone with access to the HAR file can impersonate your account and access all the information submitted while recording, such as personal details, passwords, and credit card numbers.</div>
           <h4>Instructions</h4>
+          <div class="kb-tabs" role="tablist" aria-label="Browser" hidden>
+            <button type="button" role="tab" id="tab-chrome" aria-controls="panel-chrome" aria-selected="true">Chrome</button>
+            <button type="button" role="tab" id="tab-edge" aria-controls="panel-edge" aria-selected="false" tabindex="-1">Edge</button>
+            <button type="button" role="tab" id="tab-firefox" aria-controls="panel-firefox" aria-selected="false" tabindex="-1">Firefox</button>
+          </div>
+
+          <div class="kb-panel" role="tabpanel" id="panel-chrome" aria-labelledby="tab-chrome">
           <h5>Generate a HAR file in Chrome</h5>
           <ol>
             <li>Go to the page where you&rsquo;re having the issue.</li>
             <li>Right-click the page and select <strong>Inspect</strong> to open Chrome Developer Tools.
               <img src="../assets/samples/kb/har-1.webp" width="786" height="220" loading="lazy" alt="Chrome right-click menu with Inspect highlighted." /></li>
             <li>In the Developer Tools panel, select the <strong>Network</strong> tab.</li>
-            <li>Find the record button in the top-left corner of the <strong>Network</strong> tab. Make sure it shows it&rsquo;s recording (it&rsquo;s red when recording). Select the record button to turn on recording if it&rsquo;s off.
+            <li>Find the record button in the top-left corner of the <strong>Network</strong> tab. The button is red while it&rsquo;s recording. If it isn&rsquo;t red, select it to start recording.
               <img src="../assets/samples/kb/har-2.webp" width="828" height="174" loading="lazy" alt="Chrome Network tab with the red record button and the tooltip Stop recording network log." /></li>
             <li>Select the <strong>Preserve log</strong> checkbox.</li>
             <li>Select the <strong>Clear network log</strong> button to clear any existing logs from the <strong>Network</strong> tab.
@@ -97,6 +104,73 @@
             <li>Upload the HAR file to your ticket with Flexera Support for further investigation.</li>
           </ol>
           <p>For more details, see &ldquo;Capture web session traffic&rdquo; in Google&rsquo;s Help Center.</p>
+          <h5>Get console logs in Chrome</h5>
+          <ol>
+            <li>Go to the page where you&rsquo;re having the issue.</li>
+            <li>Right-click the page and select <strong>Inspect</strong> to open Chrome Developer Tools.</li>
+            <li>Select the <strong>Console</strong> tab.
+              <img src="../assets/samples/kb/chrome-console-1.webp" width="932" height="121" loading="lazy" alt="Chrome Developer Tools with the Console tab highlighted." /></li>
+            <li>Select the <strong>Clear console</strong> button, then reproduce the issue in Chrome.
+              <img src="../assets/samples/kb/chrome-console-2.webp" width="487" height="221" loading="lazy" alt="Chrome Console tab with the Clear console button and its tooltip." /></li>
+            <li>Take a screenshot of any errors that appear.</li>
+          </ol>
+          </div>
+
+          <div class="kb-panel" role="tabpanel" id="panel-edge" aria-labelledby="tab-edge">
+          <h5>Generate a HAR file in Edge</h5>
+          <ol>
+            <li>Go to the page where you&rsquo;re having the issue.</li>
+            <li>Right-click the page and select <strong>Inspect</strong> to open Edge Developer Tools.
+              <img src="../assets/samples/kb/edge-1.webp" width="924" height="312" loading="lazy" alt="Edge right-click menu with Inspect highlighted." /></li>
+            <li>Select the <strong>Network</strong> tab.
+              <img src="../assets/samples/kb/edge-2.webp" width="924" height="134" loading="lazy" alt="Edge Developer Tools with the pointer on the Network tab." /></li>
+            <li>Find the record button in the top-left corner of the <strong>Network</strong> tab. The button is red while it&rsquo;s recording. If it isn&rsquo;t red, select it to start recording.
+              <img src="../assets/samples/kb/edge-3.webp" width="622" height="241" loading="lazy" alt="Edge Network tab with the red record button and the tooltip Stop recording network log." /></li>
+            <li>Select the <strong>Preserve log</strong> checkbox.</li>
+            <li>Reproduce the issue you&rsquo;re experiencing in Edge.</li>
+            <li>Select the <strong>Export HAR</strong> button and save the file to your computer.
+              <img src="../assets/samples/kb/edge-4.webp" width="870" height="229" loading="lazy" alt="Edge Network tab toolbar with the download button and the tooltip Export HAR." /></li>
+            <li>Upload the HAR file to your ticket with Flexera Support for further investigation.</li>
+          </ol>
+          <p>For more details, see &ldquo;Inspect network activity&rdquo; in Microsoft&rsquo;s documentation.</p>
+          <h5>Get console logs in Edge</h5>
+          <ol>
+            <li>Go to the page where you&rsquo;re having the issue.</li>
+            <li>Right-click the page and select <strong>Inspect</strong> to open Edge Developer Tools.</li>
+            <li>Select the <strong>Console</strong> tab.
+              <img src="../assets/samples/kb/edge-console-1.webp" width="828" height="145" loading="lazy" alt="Edge Developer Tools with the pointer on the Console tab." /></li>
+            <li>Select the <strong>Clear console</strong> button to clear existing logs.
+              <img src="../assets/samples/kb/edge-console-2.webp" width="804" height="220" loading="lazy" alt="Edge Console tab with the Clear console button and its tooltip." /></li>
+            <li>Reproduce the issue you&rsquo;re experiencing in Edge.</li>
+            <li>Take a screenshot of any errors that appear.</li>
+          </ol>
+          </div>
+
+          <div class="kb-panel" role="tabpanel" id="panel-firefox" aria-labelledby="tab-firefox">
+          <h5>Generate a HAR file in Firefox</h5>
+          <ol>
+            <li>Go to the page where you&rsquo;re having the issue.</li>
+            <li>Press <strong>Ctrl + Shift + K</strong> (<strong>Cmd + Option + K</strong> on macOS) to open the Web Console.</li>
+            <li>In the <strong>Network</strong> tab, make sure <strong>Persist Logs</strong> is turned on (<strong>gear icon &gt; Persist Logs</strong>).
+              <img src="../assets/samples/kb/firefox-1.webp" width="362" height="331" loading="lazy" alt="Firefox settings menu opened from the gear icon, with Persist Logs checked." /></li>
+            <li>Refresh the page to start recording network activity, then reproduce the issue.</li>
+            <li>When the page has fully loaded, right-click any entry in the <strong>Network</strong> tab and select <strong>Save All As HAR</strong>.</li>
+            <li>Save the HAR file to your computer.</li>
+            <li>Upload the HAR file to your ticket with Flexera Support for further investigation.</li>
+          </ol>
+          <h5>Get console logs in Firefox</h5>
+          <ol>
+            <li>Go to the page where you&rsquo;re having the issue.</li>
+            <li>Press <strong>Ctrl + Shift + K</strong> (<strong>Cmd + Option + K</strong> on macOS) to open the Web Console.</li>
+            <li>Reproduce the issue to capture the relevant logs.</li>
+            <li>Right-click in the console and select <strong>Copy All Messages</strong>.
+              <img src="../assets/samples/kb/firefox-2.webp" width="346" height="342" loading="lazy" alt="Firefox console right-click menu with Copy all Messages highlighted." /></li>
+            <li>Paste the copied logs into a text editor and save the file.</li>
+          </ol>
+          </div>
+
+          <h4>Learn more</h4>
+          <p>Flexera Support may also request a HAR file for other troubleshooting purposes, such as retrieving cloud application URLs. For details, see &ldquo;Retrieve cloud application URLs using a HAR file.&rdquo;</p>
         </div>
       </section>
       <section class="wrap cs-section">
@@ -305,6 +379,26 @@ Write-Host "-----------------------------------------------------"</code></pre>
   </footer>
 
   <script src="../js/main.js"></script>
+  <script>
+  (function(){
+    var list=document.querySelector('.kb-tabs'); if(!list) return;
+    var tabs=[].slice.call(list.querySelectorAll('[role=tab]'));
+    function show(t,focus){
+      tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on;});
+      if(focus) t.focus();
+    }
+    list.hidden=false; show(tabs[0]);
+    tabs.forEach(function(t,i){
+      t.addEventListener('click',function(){show(t);});
+      t.addEventListener('keydown',function(e){
+        var k={ArrowRight:1,ArrowLeft:-1}[e.key];
+        if(k){e.preventDefault();show(tabs[(i+k+tabs.length)%tabs.length],true);}
+        else if(e.key==='Home'){e.preventDefault();show(tabs[0],true);}
+        else if(e.key==='End'){e.preventDefault();show(tabs[tabs.length-1],true);}
+      });
+    });
+  })();
+  </script>
   <script>document.querySelectorAll(".year").forEach(function(e){e.textContent=new Date().getFullYear();});</script>
 </body>
 </html>

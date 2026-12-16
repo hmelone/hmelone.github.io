@@ -1478,3 +1478,32 @@ a:hover {
 .kb pre:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 .kb .kb-cap { font-size: var(--t-small); color: #5a5a55; }
 .kb a { color: #1a5c96; text-decoration: underline; text-underline-offset: 2px; }
+
+/* Browser tabs inside a knowledge article */
+.kb .kb-tabs {
+  display: flex;
+  gap: 0.25rem;
+  border-bottom: 1px solid #b9b9b4;
+  margin: var(--s-3) 0 var(--s-2);
+}
+.kb .kb-tabs[hidden] { display: none; }
+.kb .kb-tabs button {
+  font: inherit;
+  font-weight: 600;
+  color: #3d3d39;
+  background: transparent;
+  border: 1px solid transparent;
+  border-bottom: 0;
+  border-radius: 6px 6px 0 0;
+  padding: 0.45rem 1rem;
+  margin-bottom: -1px;
+  cursor: pointer;
+}
+.kb .kb-tabs button:hover { background: #efefec; }
+.kb .kb-tabs button[aria-selected="true"] {
+  color: #0e0e0c;
+  background: #fff;
+  border-color: #b9b9b4;
+}
+.kb .kb-tabs button:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
+.kb .kb-panel > h5:first-child { margin-top: var(--s-4); }
