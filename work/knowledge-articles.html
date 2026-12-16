@@ -175,27 +175,31 @@
       </section>
       <section class="wrap cs-section">
         <span class="label">Troubleshooting</span>
-        <h2>Okta &ldquo;400 Login Failed&rdquo; error during single sign-on</h2>
+        <h2>Resolve Okta &ldquo;400 Login Failed&rdquo; error during single sign-on</h2>
         <div class="prose">
-          <p>The article names the error exactly as users see it and explains the cause in the first paragraph: the domain Okta is using has not been verified in Flexera One. A screenshot of the error page lets readers confirm they are in the right place.</p>
-          <p>The solution is four short steps with an annotated screenshot that points to the &ldquo;Unverified&rdquo; status. A closing note explains how to avoid the error next time.</p>
+          <p>The article names the error exactly as users see it and gives the most common cause in the first paragraph: a domain that hasn&rsquo;t been verified for the identity provider. Screenshots of the error page and the Domains tab let readers confirm they&rsquo;re in the right place.</p>
+          <p>The fix requires a DNS change, which many Flexera admins can&rsquo;t make themselves. An &ldquo;Important&rdquo; note before the steps tells them to forward the instructions to their IT team, so nobody gets halfway through and stalls. The steps then walk through finding the verification code, adding a TXT record, and verifying the domain.</p>
         </div>
-        <div class="kb" role="region" aria-label="Article text: Okta 400 Login Failed error">
+        <div class="kb" role="region" aria-label="Article text: Resolve Okta 400 Login Failed error">
           <div class="kb-bar" aria-hidden="true"><i></i><i></i><i></i><span>Flexera knowledge base</span></div>
-          <h3>Okta &ldquo;400 Login Failed&rdquo; error during single sign-on (SSO)</h3>
-          <p>You might see a &ldquo;400 Login Failed&rdquo; error when you use Okta single sign-on (SSO) to log in to Flexera One. This error occurs when Okta tries to authenticate with a domain that hasn&rsquo;t been verified in Flexera One. Flexera One requires each domain used for SSO to be verified to protect the security of the sign-in process.</p>
+          <h3>Resolve Okta &ldquo;400 Login Failed&rdquo; error during single sign-on (SSO)</h3>
+          <p>A 400 error may occur after you enable single sign-on (SSO) because of a configuration issue. The most common cause is an unverified domain associated with your identity provider. Follow the steps below to verify your domain and resolve this error.</p>
           <img src="../assets/samples/kb/okta-1.webp" width="547" height="591" loading="lazy" alt="Okta error page showing 400, Login Failed, and the error code GENERAL_NONSUCCESS." />
-          <h4>Solution</h4>
-          <p>To resolve the Okta &ldquo;400 Login Failed&rdquo; error, follow these steps.</p>
+          <img src="../assets/samples/kb/okta-2.webp" width="1070" height="482" loading="lazy" alt="Flexera One Identity Providers page on the Domains tab. The Add a Domain button is highlighted, and an arrow points to a domain with the status Unverified." />
+          <div class="kb-note"><strong>IMPORTANT:</strong> To perform the following steps, you need permission to change DNS settings. If you don&rsquo;t have these permissions, forward the instructions to your IT or admin team.</div>
           <ol>
-            <li>Log in to Flexera One.</li>
-            <li>Go to <strong>Administration &gt; Identity Providers &gt; Domains</strong>.
-              <img src="../assets/samples/kb/okta-2.webp" width="1070" height="482" loading="lazy" alt="Flexera One Identity Providers page on the Domains tab. The Add a Domain button is highlighted, and an arrow points to a domain with the status Unverified." /></li>
-            <li>Select <strong>Add a Domain</strong> and follow the prompts.</li>
-            <li>Save the changes to the identity provider settings.</li>
+            <li>Go to <strong>Administration</strong> in your Flexera environment.</li>
+            <li>Select <strong>Identity Providers</strong>.</li>
+            <li>Choose the identity provider you created earlier.</li>
+            <li>Select <strong>Domains</strong>.
+              <ul><li>You should see your domain with a verification code similar to this example: <strong>flexera-domain-verification-xxxxxxxxxxxxxx</strong></li></ul></li>
+            <li>Create a DNS TXT record using the verification code in your domain host&rsquo;s DNS records.
+              <ul><li>Make sure the TXT record is publicly accessible.</li></ul>
+              <div class="kb-note"><strong>NOTE:</strong> If the TXT record isn&rsquo;t visible, domain verification can&rsquo;t be completed.</div></li>
+            <li>When the TXT record is available, return to the domain settings in Flexera:
+              <ul><li>Select <strong>Actions</strong>.</li><li>Select <strong>Verify</strong>.</li></ul></li>
           </ol>
-          <p>Try signing in with SSO again to confirm the issue is resolved.</p>
-          <div class="kb-note"><strong>NOTE:</strong> To avoid this error in the future, verify any new domain before you use it for SSO.</div>
+          <p>For more details about verifying a domain, see <a href="https://docs.flexera.com/flexera-one/administration/identity-provider-configuration/setting-up-an-identity-provider-for-flexera-one/verifying-a-domain-with-a-txt-record">Verifying a Domain with a TXT Record</a>.</p>
         </div>
       </section>
       <section class="wrap cs-section">
