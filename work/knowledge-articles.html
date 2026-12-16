@@ -80,10 +80,13 @@
           <p>Use the instructions below to generate a HAR file and console logs for your browser.</p>
           <div class="kb-note"><strong>IMPORTANT:</strong> HAR files contain sensitive data, including the content of your cookies and the pages you downloaded while making the recording. Anyone with access to the HAR file can impersonate your account and access all the information submitted while recording, such as personal details, passwords, and credit card numbers.</div>
           <h4>Instructions</h4>
-          <div class="kb-tabs" role="tablist" aria-label="Browser" hidden>
+          <div class="kb-tabs" hidden>
+            <span class="kb-tabs-label" aria-hidden="true">Choose your browser:</span>
+            <div role="tablist" aria-label="Choose your browser" style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
             <button type="button" role="tab" id="tab-chrome" aria-controls="panel-chrome" aria-selected="true">Chrome</button>
             <button type="button" role="tab" id="tab-edge" aria-controls="panel-edge" aria-selected="false" tabindex="-1">Edge</button>
             <button type="button" role="tab" id="tab-firefox" aria-controls="panel-firefox" aria-selected="false" tabindex="-1">Firefox</button>
+            </div>
           </div>
 
           <div class="kb-panel" role="tabpanel" id="panel-chrome" aria-labelledby="tab-chrome">
